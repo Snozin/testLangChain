@@ -18,6 +18,7 @@ const Wilson = new ChatOpenAI({
   modelName: 'Wilson-3.8',
   temperature: 0.1,
   apiKey: 'llamacpp',
+  maxTokens: 5000,
   configuration: {
     baseURL: 'http://localhost:8080/v1',
   },
